@@ -1,0 +1,25 @@
+{
+    "name": "hivewrite-sdk",
+    "version": "1.2.22",
+    "description": "Email Editor SDK for React and JavaScript applications",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "license": "MIT",
+    "files": [
+        "bundle.min.js",
+        "index.js",
+        "index.d.ts",
+        "README.md",
+        "assets"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "keywords": [
+        "email-editor",
+        "email-builder",
+        "email-sdk",
+        "email-editor-sdk",
+        "email-builder-sdk"
+    ]
+}
