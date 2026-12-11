@@ -1,6 +1,6 @@
 {
     "name": "hivewrite-sdk",
-    "version": "1.2.23",
+    "version": "1.2.24",
     "description": "Email Editor SDK for React and JavaScript applications",
     "main": "index.js",
     "types": "index.d.ts",
